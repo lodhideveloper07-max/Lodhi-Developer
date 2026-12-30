@@ -180,7 +180,7 @@ import {
     }
 
     // Photo
-    const photoSrc = cfg.photoDataUrl || 'assets/portrait.jpg';
+    const photoSrc = cfg.photoDataUrl || 'assets/lodhi-portrait.png';
     document.querySelectorAll('.stage-portrait, .face img').forEach((img) => {
       img.src = photoSrc;
     });
