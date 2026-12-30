@@ -10,6 +10,8 @@
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#090705" />
   <link rel="canonical" href="https://lodhi-developer.vercel.app/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="manifest" href="manifest.webmanifest" />
 
   <!-- Open Graph / Social Sharing SEO -->
   <meta property="og:type" content="website" />
@@ -24,20 +26,59 @@
   <meta name="twitter:description" content="Full Stack Web Developer crafting modern, fast, and interactive websites." />
   <meta name="twitter:image" content="assets/portrait.jpg" />
 
-  <!-- Google Structured Data (JSON-LD Schema) -->
+  <!-- Google Structured Data (JSON-LD @graph: Person + Service + FAQPage) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Umar Hayat",
-    "alternateName": "Lodhi Developer",
-    "jobTitle": "Full Stack Web Developer",
-    "url": "https://lodhi-developer.vercel.app/",
-    "image": "https://lodhi-developer.vercel.app/assets/portrait.jpg",
-    "sameAs": [
-      "https://instagram.com"
-    ],
-    "knowsAbout": ["Web Development", "React", "Next.js", "TypeScript", "Node.js", "MongoDB", "UI/UX Design", "SEO"]
+    "@graph": [
+      {
+        "@type": "Person",
+        "name": "Umar Hayat",
+        "alternateName": "Lodhi Developer",
+        "jobTitle": "Full Stack Web Developer",
+        "url": "https://lodhi-developer.vercel.app/",
+        "image": "https://lodhi-developer.vercel.app/assets/portrait.jpg",
+        "sameAs": ["https://instagram.com"],
+        "knowsAbout": ["Web Development", "React", "Next.js", "TypeScript", "Node.js", "MongoDB", "UI/UX Design", "Technical SEO"]
+      },
+      {
+        "@type": "ProfessionalService",
+        "name": "Lodhi Developer",
+        "url": "https://lodhi-developer.vercel.app/",
+        "founder": "Umar Hayat",
+        "description": "Custom web development, e-commerce stores, 3D interactive websites, and SEO optimization.",
+        "serviceType": ["Web Development", "UI/UX Design", "E-Commerce Development", "SEO & Performance Optimization"]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What services does Lodhi Developer offer?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Umar Hayat (Lodhi Developer) builds custom responsive websites, React & Next.js web apps, e-commerce stores, interactive 3D experiences, and provides speed & SEO optimization."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does it take to build a custom website?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A modern business or portfolio website typically takes 5 to 10 days, while full-stack web apps or custom e-commerce stores take 2 to 4 weeks."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are websites SEO-friendly and mobile responsive?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, every project is built mobile-first with clean semantic HTML, fast Core Web Vitals, meta tags, and Schema.org structured data for Google ranking."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
 
@@ -49,6 +90,12 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- Luxury Monogram Preloader -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-mark">L<span>D</span></div>
+    <div class="preloader-bar"><span></span></div>
+  </div>
+
   <!-- Top Scroll Progress Bar -->
   <div id="scroll-progress" aria-hidden="true"></div>
 
@@ -91,6 +138,17 @@
   <main>
     <!-- ===================== HERO ===================== -->
     <section id="home" class="hero w">
+      <!-- Animated 3D Portfolio Showcase Backdrop (Video-Style Loop) -->
+      <div class="hero-backdrop" aria-hidden="true">
+        <div class="reel-grid">
+          <div class="reel-card"><div class="reel-bar"></div><div class="reel-hero"></div><div class="reel-cols"><span></span><span></span><span></span></div></div>
+          <div class="reel-card"><div class="reel-bar"></div><div class="reel-hero gold"></div><div class="reel-cols"><span></span><span></span></div></div>
+          <div class="reel-card"><div class="reel-bar"></div><div class="reel-hero"></div><div class="reel-cols"><span></span><span></span><span></span></div></div>
+          <div class="reel-card"><div class="reel-bar"></div><div class="reel-hero gold"></div><div class="reel-cols"><span></span><span></span></div></div>
+          <div class="reel-card"><div class="reel-bar"></div><div class="reel-hero"></div><div class="reel-cols"><span></span><span></span><span></span></div></div>
+          <div class="reel-card"><div class="reel-bar"></div><div class="reel-hero gold"></div><div class="reel-cols"><span></span><span></span></div></div>
+        </div>
+      </div>
       <div class="vline" aria-hidden="true"></div>
 
       <!-- Floating Top-Right Aside -->
@@ -362,6 +420,28 @@
       </div>
     </section>
 
+    <!-- ===================== TECH STACK MARQUEE ===================== -->
+    <div class="marquee-wrap w" aria-hidden="true">
+      <div class="marquee-track">
+        <span>React &amp; Next.js</span><i>✦</i>
+        <span>TypeScript</span><i>✦</i>
+        <span>Three.js &amp; 3D UI</span><i>✦</i>
+        <span>GSAP Motion</span><i>✦</i>
+        <span>Node.js &amp; Express</span><i>✦</i>
+        <span>MongoDB &amp; Firebase</span><i>✦</i>
+        <span>Technical SEO</span><i>✦</i>
+        <span>Tailwind CSS</span><i>✦</i>
+        <span>React &amp; Next.js</span><i>✦</i>
+        <span>TypeScript</span><i>✦</i>
+        <span>Three.js &amp; 3D UI</span><i>✦</i>
+        <span>GSAP Motion</span><i>✦</i>
+        <span>Node.js &amp; Express</span><i>✦</i>
+        <span>MongoDB &amp; Firebase</span><i>✦</i>
+        <span>Technical SEO</span><i>✦</i>
+        <span>Tailwind CSS</span><i>✦</i>
+      </div>
+    </div>
+
     <!-- ===================== FEATURED PROJECTS ===================== -->
     <section id="projects" class="panel w">
       <div class="proj-head">
@@ -513,6 +593,29 @@
       </div>
     </section>
 
+    <!-- ===================== SEO FAQ ACCORDION ===================== -->
+    <section id="faq" class="panel faq-panel w">
+      <div class="faq-head">
+        <div class="pill">✦ Quick Answers</div>
+        <h2>Frequently Asked <span>Questions</span></h2>
+        <p>Everything you need to know before starting your project.</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>What services does Lodhi Developer offer?</summary>
+          <p>Umar Hayat (Lodhi Developer) builds custom responsive websites, React &amp; Next.js web apps, e-commerce stores, interactive 3D experiences, and provides speed &amp; SEO optimization.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How long does it take to build a custom website?</summary>
+          <p>A modern business or portfolio website typically takes 5 to 10 days, while full-stack web apps or custom e-commerce stores take 2 to 4 weeks.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Are websites SEO-friendly and mobile responsive?</summary>
+          <p>Yes, every project is built mobile-first with clean semantic HTML, fast Core Web Vitals, meta tags, and Schema.org structured data for Google ranking.</p>
+        </details>
+      </div>
+    </section>
+
     <!-- ===================== TESTIMONIALS & CONTACT DUO ===================== -->
     <div class="duo w">
       <!-- Testimonials -->
@@ -613,165 +716,9 @@
     </div>
   </div>
 
-  <!-- Toast Notification, Control Panel Trigger & Back to Top -->
+  <!-- Toast Notification & Back to Top -->
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <button id="open-admin" class="admin-trigger" type="button" aria-label="Open Control Panel" title="Customize Portfolio">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
-    <span>Control Panel</span>
-  </button>
   <button id="back-top" class="back-top" type="button" aria-label="Back to top" title="Back to top">&uarr;</button>
-
-  <!-- ===================== CONTROL PANEL DRAWER ===================== -->
-  <aside id="admin-drawer" class="admin-drawer" aria-hidden="true" aria-label="Portfolio Control Panel">
-    <div class="admin-head">
-      <div>
-        <h3>Control <span>Panel</span></h3>
-        <small id="admin-subtitle">Google Auth Protected</small>
-      </div>
-      <button type="button" id="close-admin" class="modal-close" aria-label="Close Control Panel">&times;</button>
-    </div>
-
-    <!-- Admin Google Login Gate (shown until authorized Google account signs in) -->
-    <div id="admin-auth-gate" class="admin-auth-gate">
-      <div class="auth-lock-icon" aria-hidden="true">🔒</div>
-      <h4>Admin Access Only</h4>
-      <p id="auth-gate-msg">
-        Control Panel sirf authorized Google account se unlock hota hai.
-      </p>
-      <button type="button" id="google-login-btn" class="btn solid google-btn">
-        <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
-          <path fill="#160f07" d="M21.35 11.1h-9.17v2.98h5.27c-.23 1.47-1.69 4.31-5.27 4.31-3.17 0-5.76-2.63-5.76-5.89s2.59-5.89 5.76-5.89c1.81 0 3.02.77 3.71 1.43l2.53-2.44C16.8 4.1 14.69 3.2 12.18 3.2 7.03 3.2 2.86 7.38 2.86 12.5s4.17 9.3 9.32 9.3c5.38 0 8.95-3.78 8.95-9.1 0-.61-.07-1.08-.18-1.6z"/>
-        </svg>
-        Sign in with Google
-      </button>
-      <div id="auth-setup-note" class="auth-setup-note" hidden>
-        Firebase config set nahi hai. <code>firebase-config.js</code> mein apna Firebase project config aur Gmail add karein.
-      </div>
-    </div>
-
-    <!-- Protected Admin Controls (hidden until Google Sign-In succeeds) -->
-    <div id="admin-protected" class="admin-protected" hidden>
-      <div class="admin-user-bar">
-        <span id="admin-user-email" class="admin-user-email"></span>
-        <button type="button" id="google-logout-btn" class="copy-code-btn">Logout</button>
-      </div>
-
-      <div class="admin-tabs" role="tablist">
-      <button type="button" class="admin-tab active" data-tab="tab-profile">Profile</button>
-      <button type="button" class="admin-tab" data-tab="tab-contact">Contact</button>
-      <button type="button" class="admin-tab" data-tab="tab-projects">Projects</button>
-      <button type="button" class="admin-tab" data-tab="tab-features">Features</button>
-    </div>
-
-    <div class="admin-body">
-      <!-- Tab 1: Profile -->
-      <div id="tab-profile" class="admin-pane active">
-        <label class="ctrl-label">First Name
-          <input type="text" id="cfg-first" placeholder="Umar" />
-        </label>
-        <label class="ctrl-label">Last Name
-          <input type="text" id="cfg-last" placeholder="Hayat" />
-        </label>
-        <label class="ctrl-label">Brand / Business Name
-          <input type="text" id="cfg-brand" placeholder="Lodhi Developer" />
-        </label>
-        <label class="ctrl-label">Hero Bio
-          <textarea id="cfg-bio" rows="3"></textarea>
-        </label>
-        <div class="ctrl-row-3">
-          <label class="ctrl-label">Years
-            <input type="text" id="cfg-stat-years" placeholder="2+" />
-          </label>
-          <label class="ctrl-label">Projects
-            <input type="text" id="cfg-stat-projects" placeholder="10+" />
-          </label>
-          <label class="ctrl-label">Satisfaction
-            <input type="text" id="cfg-stat-sat" placeholder="100%" />
-          </label>
-        </div>
-        <label class="ctrl-label">Upload Your Photo (Hero &amp; About)
-          <input type="file" id="cfg-photo-file" accept="image/*" />
-        </label>
-      </div>
-
-      <!-- Tab 2: Contact -->
-      <div id="tab-contact" class="admin-pane">
-        <label class="ctrl-label">WhatsApp Number (with country code, no +)
-          <input type="text" id="cfg-whatsapp" placeholder="923000000000" />
-        </label>
-        <label class="ctrl-label">Display Phone Number
-          <input type="text" id="cfg-phone" placeholder="+92 300 0000000" />
-        </label>
-        <label class="ctrl-label">Email Address
-          <input type="email" id="cfg-email" placeholder="hello@lodhideveloper.com" />
-        </label>
-        <label class="ctrl-label">Instagram Handle
-          <input type="text" id="cfg-insta" placeholder="@lodhideveloper" />
-        </label>
-        <label class="ctrl-label">Instagram URL
-          <input type="url" id="cfg-insta-url" placeholder="https://instagram.com" />
-        </label>
-      </div>
-
-      <!-- Tab 3: Projects -->
-      <div id="tab-projects" class="admin-pane">
-        <div class="ctrl-section-title">Add New Project</div>
-        <div class="ctrl-add-proj">
-          <input type="text" id="new-proj-title" placeholder="Project Title" />
-          <input type="text" id="new-proj-stack" placeholder="Tech Stack (e.g. React · Node.js)" />
-          <select id="new-proj-cat">
-            <option value="ecommerce">E-Commerce</option>
-            <option value="3d">3D &amp; Motion</option>
-            <option value="fullstack">Full Stack</option>
-          </select>
-          <input type="url" id="new-proj-url" placeholder="Live Demo URL (optional)" />
-          <textarea id="new-proj-desc" rows="2" placeholder="Short project description"></textarea>
-          <button type="button" id="add-proj-btn" class="btn solid sm">+ Add Project</button>
-        </div>
-        <div class="ctrl-section-title" style="margin-top:16px;">Manage Projects</div>
-        <div id="admin-proj-list" class="admin-proj-list"></div>
-      </div>
-
-      <!-- Tab 4: Features & Enablement -->
-      <div id="tab-features" class="admin-pane">
-        <div class="ctrl-section-title">Enable / Disable Features</div>
-        <label class="toggle-row">
-          <span>Gold Particles &amp; Cursor Glow</span>
-          <input type="checkbox" id="tog-particles" checked />
-        </label>
-        <label class="toggle-row">
-          <span>Typing Role Rotator</span>
-          <input type="checkbox" id="tog-typing" checked />
-        </label>
-        <label class="toggle-row">
-          <span>3D Card Tilt Effect</span>
-          <input type="checkbox" id="tog-tilt" checked />
-        </label>
-        <label class="toggle-row">
-          <span>Available for Freelance Badge</span>
-          <input type="checkbox" id="tog-avail" checked />
-        </label>
-        <label class="toggle-row">
-          <span>Testimonials Section</span>
-          <input type="checkbox" id="tog-reviews" checked />
-        </label>
-
-        <div class="ctrl-section-title" style="margin-top:16px;">Accent Theme Color</div>
-        <div class="theme-swatches">
-          <button type="button" class="swatch active" data-accent="#f0c384" data-glow="#f0a84c" style="background:#f0c384" title="Champagne Gold"></button>
-          <button type="button" class="swatch" data-accent="#4ade80" data-glow="#22c55e" style="background:#4ade80" title="Emerald"></button>
-          <button type="button" class="swatch" data-accent="#38bdf8" data-glow="#0284c7" style="background:#38bdf8" title="Royal Cyan"></button>
-          <button type="button" class="swatch" data-accent="#fb7185" data-glow="#e11d48" style="background:#fb7185" title="Rose Gold"></button>
-        </div>
-
-        <div class="admin-actions-row">
-          <button type="button" id="export-cfg" class="btn sm">Export JSON</button>
-          <button type="button" id="reset-cfg" class="btn sm">Reset Default</button>
-        </div>
-      </div>
-    </div>
-    </div>
-  </aside>
 
   <script src="firebase-config.js"></script>
   <script type="module" src="script.js"></script>

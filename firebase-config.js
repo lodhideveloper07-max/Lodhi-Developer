@@ -6,6 +6,7 @@
 window.LODHI_FIREBASE = {
   // Sirf yahi authorized Google account(s) Admin Panel khol sakenge:
   adminEmails: [
+    "lodhideveloper07@gmail.com",
     "umarhayatlodhi25@gmail.com"
   ],
 

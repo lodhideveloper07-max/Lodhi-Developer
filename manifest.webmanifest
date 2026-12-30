@@ -1,0 +1,16 @@
+{
+  "name": "Umar Hayat | Lodhi Developer",
+  "short_name": "Lodhi Dev",
+  "description": "Full Stack Web Developer Portfolio — Responsive Websites, E-Commerce, 3D UI & SEO",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090705",
+  "theme_color": "#f0c384",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

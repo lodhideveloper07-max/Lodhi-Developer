@@ -147,6 +147,12 @@ import {
     toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2400);
   }
 
+  // 0. Dismiss Luxury Preloader
+  const preloader = document.getElementById('preloader');
+  if (preloader) {
+    setTimeout(() => preloader.classList.add('done'), 450);
+  }
+
   // 1. Apply Config to Live DOM
   function applyConfigToDOM() {
     // Names & Brand
@@ -544,11 +550,16 @@ import {
       const el = document.getElementById(id);
       if (el) el.value = cfg[key] || '';
     });
-    document.getElementById('tog-particles').checked = cfg.features.particles;
-    document.getElementById('tog-typing').checked = cfg.features.typing;
-    document.getElementById('tog-tilt').checked = cfg.features.tilt;
-    document.getElementById('tog-avail').checked = cfg.features.avail;
-    document.getElementById('tog-reviews').checked = cfg.features.reviews;
+    [
+      ['tog-particles', cfg.features.particles],
+      ['tog-typing', cfg.features.typing],
+      ['tog-tilt', cfg.features.tilt],
+      ['tog-avail', cfg.features.avail],
+      ['tog-reviews', cfg.features.reviews]
+    ].forEach(([id, val]) => {
+      const el = document.getElementById(id);
+      if (el) el.checked = val;
+    });
   }
 
   bindings.forEach(([id, key]) => {
