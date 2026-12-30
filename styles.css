@@ -1854,6 +1854,25 @@ footer .socials {
 
 
 /* ==========================================================================
+   Keyboard Accessibility & Footer Copyright
+   ========================================================================== */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--g);
+  outline-offset: 3px;
+}
+
+.footer-copy {
+  margin-top: 4px;
+  font-size: 11.5px;
+  color: var(--muted);
+  opacity: 0.85;
+}
+
+/* ==========================================================================
    Hero Layout & Walk-In Stage Alignment
    ========================================================================== */
 .hero {

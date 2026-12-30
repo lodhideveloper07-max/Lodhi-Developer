@@ -147,6 +147,10 @@ import {
     toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2400);
   }
 
+  // Set dynamic footer copyright year
+  const footerYearEl = document.getElementById('footer-year');
+  if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
+
   // 0. Dismiss Luxury Preloader
   const preloader = document.getElementById('preloader');
   if (preloader) {
