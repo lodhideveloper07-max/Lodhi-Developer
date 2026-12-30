@@ -2292,3 +2292,18 @@ footer .socials {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* Owner portrait: transparent-background cutout inside the reference-style arch */
+.stage-portrait {
+  object-fit: contain;
+  object-position: center bottom;
+  mix-blend-mode: normal;
+  filter: drop-shadow(0 10px 24px #000b) drop-shadow(0 0 20px #f0c38455);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 92%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 92%, transparent 100%);
+}
+.face img { object-fit: contain; }
+@media (max-width: 600px) {
+  .stage-portrait { max-width: 88%; height: 80%; }
+}
