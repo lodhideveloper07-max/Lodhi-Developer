@@ -1,6 +1,15 @@
 /* ==========================================================================
-   Umar Hayat | Lodhi Developer — Portfolio Engine & Live Control Panel
+   Umar Hayat | Lodhi Developer — Portfolio Engine & Firebase Google Auth
    ========================================================================== */
+
+import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js';
+import {
+  getAuth,
+  GoogleAuthProvider,
+  signInWithPopup,
+  signOut,
+  onAuthStateChanged
+} from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js';
 
 (function () {
   const STORAGE_KEY = 'lodhi_portfolio_cfg_v1';
@@ -685,4 +694,79 @@
   // Initialize
   populateAdminInputs();
   applyConfigToDOM();
+
+  // ==========================================================================
+  // 12. FIREBASE GOOGLE AUTH PROTECTION FOR CONTROL PANEL
+  // ==========================================================================
+  const authGate = document.getElementById('admin-auth-gate');
+  const adminProtected = document.getElementById('admin-protected');
+  const authGateMsg = document.getElementById('auth-gate-msg');
+  const authSetupNote = document.getElementById('auth-setup-note');
+  const googleLoginBtn = document.getElementById('google-login-btn');
+  const googleLogoutBtn = document.getElementById('google-logout-btn');
+  const adminUserEmail = document.getElementById('admin-user-email');
+
+  const fbMeta = window.LODHI_FIREBASE || {};
+  const fbCfg = fbMeta.config || {};
+  const allowedEmails = (fbMeta.adminEmails || []).map((e) => String(e).trim().toLowerCase());
+  const isFirebaseConfigured = Boolean(fbCfg.apiKey && fbCfg.apiKey !== 'YOUR_FIREBASE_API_KEY');
+
+  function setAdminUnlocked(unlocked, email = '') {
+    if (authGate) authGate.hidden = unlocked;
+    if (adminProtected) adminProtected.hidden = !unlocked;
+    if (adminUserEmail) adminUserEmail.textContent = unlocked ? email : '';
+  }
+
+  // Always start locked by default
+  setAdminUnlocked(false);
+
+  if (!isFirebaseConfigured) {
+    if (authSetupNote) authSetupNote.hidden = false;
+    if (googleLoginBtn) {
+      googleLoginBtn.addEventListener('click', () => {
+        showToast('Pehle firebase-config.js mein apna Firebase config add karein.');
+      });
+    }
+  } else {
+    const app = initializeApp(fbCfg);
+    const auth = getAuth(app);
+    const provider = new GoogleAuthProvider();
+    provider.setCustomParameters({ prompt: 'select_account' });
+
+    onAuthStateChanged(auth, async (user) => {
+      if (user && user.email) {
+        const emailLower = user.email.toLowerCase();
+        if (allowedEmails.length === 0 || allowedEmails.includes(emailLower)) {
+          setAdminUnlocked(true, user.email);
+        } else {
+          await signOut(auth);
+          setAdminUnlocked(false);
+          if (authGateMsg) {
+            authGateMsg.textContent = `Access Denied (${user.email}). Sirf authorized admin Gmail allowed hai.`;
+          }
+          showToast('Access Denied: Unauthorized Google account!');
+        }
+      } else {
+        setAdminUnlocked(false);
+      }
+    });
+
+    if (googleLoginBtn) {
+      googleLoginBtn.addEventListener('click', async () => {
+        try {
+          await signInWithPopup(auth, provider);
+        } catch (err) {
+          showToast(err?.message || 'Google Sign-In failed.');
+        }
+      });
+    }
+
+    if (googleLogoutBtn) {
+      googleLogoutBtn.addEventListener('click', async () => {
+        await signOut(auth);
+        setAdminUnlocked(false);
+        showToast('Logged out.');
+      });
+    }
+  }
 })();

@@ -9,13 +9,13 @@
   <meta name="author" content="Umar Hayat — Lodhi Developer" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#090705" />
-  <link rel="canonical" href="https://lodhideveloper07-max.github.io/Lodhi-Developer/" />
+  <link rel="canonical" href="https://lodhi-developer.vercel.app/" />
 
   <!-- Open Graph / Social Sharing SEO -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Umar Hayat | Lodhi Developer — Web Developer Portfolio" />
   <meta property="og:description" content="I build responsive, high-converting websites, e-commerce stores, and interactive 3D web experiences." />
-  <meta property="og:url" content="https://lodhideveloper07-max.github.io/Lodhi-Developer/" />
+  <meta property="og:url" content="https://lodhi-developer.vercel.app/" />
   <meta property="og:image" content="assets/portrait.jpg" />
 
   <!-- Twitter Card SEO -->
@@ -32,8 +32,8 @@
     "name": "Umar Hayat",
     "alternateName": "Lodhi Developer",
     "jobTitle": "Full Stack Web Developer",
-    "url": "https://lodhideveloper07-max.github.io/Lodhi-Developer/",
-    "image": "https://lodhideveloper07-max.github.io/Lodhi-Developer/assets/portrait.jpg",
+    "url": "https://lodhi-developer.vercel.app/",
+    "image": "https://lodhi-developer.vercel.app/assets/portrait.jpg",
     "sameAs": [
       "https://instagram.com"
     ],
@@ -626,12 +626,37 @@
     <div class="admin-head">
       <div>
         <h3>Control <span>Panel</span></h3>
-        <small>Customize details, projects &amp; features</small>
+        <small id="admin-subtitle">Google Auth Protected</small>
       </div>
       <button type="button" id="close-admin" class="modal-close" aria-label="Close Control Panel">&times;</button>
     </div>
 
-    <div class="admin-tabs" role="tablist">
+    <!-- Admin Google Login Gate (shown until authorized Google account signs in) -->
+    <div id="admin-auth-gate" class="admin-auth-gate">
+      <div class="auth-lock-icon" aria-hidden="true">🔒</div>
+      <h4>Admin Access Only</h4>
+      <p id="auth-gate-msg">
+        Control Panel sirf authorized Google account se unlock hota hai.
+      </p>
+      <button type="button" id="google-login-btn" class="btn solid google-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
+          <path fill="#160f07" d="M21.35 11.1h-9.17v2.98h5.27c-.23 1.47-1.69 4.31-5.27 4.31-3.17 0-5.76-2.63-5.76-5.89s2.59-5.89 5.76-5.89c1.81 0 3.02.77 3.71 1.43l2.53-2.44C16.8 4.1 14.69 3.2 12.18 3.2 7.03 3.2 2.86 7.38 2.86 12.5s4.17 9.3 9.32 9.3c5.38 0 8.95-3.78 8.95-9.1 0-.61-.07-1.08-.18-1.6z"/>
+        </svg>
+        Sign in with Google
+      </button>
+      <div id="auth-setup-note" class="auth-setup-note" hidden>
+        Firebase config set nahi hai. <code>firebase-config.js</code> mein apna Firebase project config aur Gmail add karein.
+      </div>
+    </div>
+
+    <!-- Protected Admin Controls (hidden until Google Sign-In succeeds) -->
+    <div id="admin-protected" class="admin-protected" hidden>
+      <div class="admin-user-bar">
+        <span id="admin-user-email" class="admin-user-email"></span>
+        <button type="button" id="google-logout-btn" class="copy-code-btn">Logout</button>
+      </div>
+
+      <div class="admin-tabs" role="tablist">
       <button type="button" class="admin-tab active" data-tab="tab-profile">Profile</button>
       <button type="button" class="admin-tab" data-tab="tab-contact">Contact</button>
       <button type="button" class="admin-tab" data-tab="tab-projects">Projects</button>
@@ -745,8 +770,10 @@
         </div>
       </div>
     </div>
+    </div>
   </aside>
 
-  <script src="script.js"></script>
+  <script src="firebase-config.js"></script>
+  <script type="module" src="script.js"></script>
 </body>
 </html>

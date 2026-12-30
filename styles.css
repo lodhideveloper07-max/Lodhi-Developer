@@ -1869,3 +1869,86 @@ footer .socials {
 @media (prefers-reduced-motion: reduce) {
   .hero .copy, .hero .col { animation: none; }
 }
+
+/* ==========================================================================
+   Firebase Google Auth Gate (Control Panel Lock)
+   ========================================================================== */
+.admin-auth-gate {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 28px 24px;
+  gap: 12px;
+}
+
+.admin-auth-gate[hidden],
+.admin-protected[hidden] {
+  display: none !important;
+}
+
+.auth-lock-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #1c140b;
+  border: 1px solid var(--g);
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+  box-shadow: 0 0 22px #f0a84c33;
+}
+
+.admin-auth-gate h4 {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--text);
+}
+
+.admin-auth-gate p {
+  font-size: 13px;
+  color: var(--muted);
+  max-width: 280px;
+}
+
+.google-btn {
+  margin-top: 6px;
+}
+
+.auth-setup-note {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #1c140b;
+  border: 1px solid var(--line);
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+.admin-protected {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.admin-user-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 22px;
+  background: #14100c;
+  border-bottom: 1px solid var(--line);
+  font-size: 11.5px;
+  color: var(--g);
+}
+
+.admin-user-email {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

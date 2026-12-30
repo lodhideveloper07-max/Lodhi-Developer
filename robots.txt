@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lodhideveloper07-max.github.io/Lodhi-Developer/sitemap.xml
+Sitemap: https://lodhi-developer.vercel.app/sitemap.xml
