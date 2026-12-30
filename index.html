@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Umar Hayat | Lodhi Developer — Full Stack Web Developer Portfolio</title>
+  <meta name="description" content="Official portfolio of Umar Hayat (Lodhi Developer) — Full Stack Web Developer specializing in responsive websites, e-commerce stores, React, Next.js, and interactive 3D web experiences." />
+  <meta name="keywords" content="Umar Hayat, Lodhi Developer, Web Developer, Full Stack Developer, Portfolio, React Developer, E-Commerce Website Developer, Freelance Web Developer" />
+  <meta name="author" content="Umar Hayat — Lodhi Developer" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#090705" />
+  <link rel="canonical" href="https://lodhideveloper07-max.github.io/Lodhi-Developer/" />
+
+  <!-- Open Graph / Social Sharing SEO -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Umar Hayat | Lodhi Developer — Web Developer Portfolio" />
+  <meta property="og:description" content="I build responsive, high-converting websites, e-commerce stores, and interactive 3D web experiences." />
+  <meta property="og:url" content="https://lodhideveloper07-max.github.io/Lodhi-Developer/" />
+  <meta property="og:image" content="assets/portrait.jpg" />
+
+  <!-- Twitter Card SEO -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Umar Hayat | Lodhi Developer — Web Developer Portfolio" />
+  <meta name="twitter:description" content="Full Stack Web Developer crafting modern, fast, and interactive websites." />
+  <meta name="twitter:image" content="assets/portrait.jpg" />
+
+  <!-- Google Structured Data (JSON-LD Schema) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Umar Hayat",
+    "alternateName": "Lodhi Developer",
+    "jobTitle": "Full Stack Web Developer",
+    "url": "https://lodhideveloper07-max.github.io/Lodhi-Developer/",
+    "image": "https://lodhideveloper07-max.github.io/Lodhi-Developer/assets/portrait.jpg",
+    "sameAs": [
+      "https://instagram.com"
+    ],
+    "knowsAbout": ["Web Development", "React", "Next.js", "TypeScript", "Node.js", "MongoDB", "UI/UX Design", "SEO"]
+  }
+  </script>
+
+  <!-- Google Fonts: DM Serif Display, Inter, Caveat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Scroll Progress Bar -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Interactive Ambient Gold Particles & Cursor Glow -->
+  <canvas id="gold-particles" aria-hidden="true"></canvas>
+  <div id="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Ambient diagonal gold light beams -->
+  <div class="beams" aria-hidden="true"></div>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="w">
+    <a href="#home" class="brand" aria-label="Lodhi Developer Home">
+      <div class="monogram">L<span>D</span></div>
+      <div class="brand-text">
+        <strong>Lodhi Developer</strong>
+        <small>Umar Hayat &bull; Web Developer</small>
+      </div>
+    </a>
+
+    <nav aria-label="Primary Navigation">
+      <a href="#home" class="on">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#services">Services</a>
+      <a href="#reviews">Testimonials</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="https://wa.me/923000000000" target="_blank" rel="noopener noreferrer" class="btn sm">
+      Let's Talk
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="22" y1="2" x2="11" y2="13"></line>
+        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+      </svg>
+    </a>
+  </header>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section id="home" class="hero w">
+      <div class="vline" aria-hidden="true"></div>
+
+      <!-- Floating Top-Right Aside -->
+      <aside class="hero-aside">
+        <div class="avail" id="avail-badge">
+          <span class="dot"></span>
+          <span id="avail-text">Available for Freelance Projects</span>
+        </div>
+        <div class="script-note">Build Something<br />Amazing</div>
+      </aside>
+
+      <!-- Left Copy Column -->
+      <div class="copy">
+        <div class="pill">👋 Welcome to my Portfolio</div>
+        <h1 id="hero-name">Umar <span>Hayat</span></h1>
+        <div class="role"><span id="typed-role">Lodhi Developer</span><span class="type-cursor" aria-hidden="true">|</span></div>
+        <p class="bio" id="hero-bio">
+          I build responsive, user-focused websites with clean code and thoughtful design,
+          from high-converting online stores to interactive web experiences.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn solid">View My Work &rarr;</a>
+          <a href="#contact" class="btn">Contact Me</a>
+        </div>
+
+        <div class="socials" aria-label="Social links">
+          <a href="https://wa.me/923000000000" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </a>
+          <a href="tel:+923000000000" aria-label="Call" title="Call">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </a>
+          <a href="mailto:hello@lodhideveloper.com" aria-label="Email" title="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <span class="stat-icon">🏆</span>
+            <div>
+              <strong data-count="2" data-suffix="+">2+</strong>
+              <span>Years Experience</span>
+            </div>
+          </div>
+          <div class="stat">
+            <span class="stat-icon">📁</span>
+            <div>
+              <strong data-count="10" data-suffix="+">10+</strong>
+              <span>Projects Completed</span>
+            </div>
+          </div>
+          <div class="stat">
+            <span class="stat-icon">♥</span>
+            <div>
+              <strong data-count="100" data-suffix="%">100%</strong>
+              <span>Client Satisfaction</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Stage Column -->
+      <div class="col">
+        <div class="stage">
+          <img src="assets/stage.jpg" alt="Glowing gold studio arch stage" class="stage-bg" />
+          <div class="stage-watermark" aria-hidden="true">LD</div>
+          <img src="assets/portrait.jpg" alt="Umar Hayat — Lodhi Developer portrait" class="stage-portrait" />
+        </div>
+
+        <div class="quick-actions">
+          <a href="https://wa.me/923000000000" target="_blank" rel="noopener noreferrer" class="quick-pill">WhatsApp</a>
+          <a href="tel:+923000000000" class="quick-pill">Call</a>
+          <a href="mailto:hello@lodhideveloper.com" class="quick-pill">Email</a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="quick-pill">Instagram</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Glowing Wave Divider -->
+    <div class="glow-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 54" preserveAspectRatio="none">
+        <defs>
+          <filter id="gold-glow" x="-10%" y="-50%" width="120%" height="200%">
+            <feGaussianBlur stdDeviation="3.5" result="blur" />
+            <feMerge>
+              <feMergeNode in="blur" />
+              <feMergeNode in="SourceGraphic" />
+            </feMerge>
+          </filter>
+        </defs>
+        <path d="M0,36 C360,4 1080,4 1440,36" fill="none" stroke="#ffd59a" stroke-width="1.6" filter="url(#gold-glow)" opacity="0.85" />
+        <path d="M0,44 C420,16 1020,16 1440,44" fill="none" stroke="#f0a84c" stroke-width="1" opacity="0.45" />
+      </svg>
+    </div>
+
+    <!-- ===================== ABOUT ME ===================== -->
+    <section id="about" class="panel about w">
+      <div class="face">
+        <img src="assets/portrait.jpg" alt="Umar Hayat" />
+      </div>
+
+      <div class="about-copy">
+        <h2>About <span>Me</span></h2>
+        <p>
+          I'm <strong>Umar Hayat</strong>, founder of <strong>Lodhi Developer</strong> &mdash; a passionate Web Developer
+          with expertise in modern web technologies. I love building fast, visually striking, and user-friendly websites that make a lasting impact.
+        </p>
+        <a href="#skills" class="btn sm">Explore More &rarr;</a>
+      </div>
+
+      <ul class="about-list">
+        <li><span class="badge-sq">#</span> Full Stack Developer</li>
+        <li><span class="badge-sq">◎</span> Problem Solver</li>
+        <li><span class="badge-sq">✦</span> Creative Thinker</li>
+        <li><span class="badge-sq">⌘</span> Tech Enthusiast</li>
+      </ul>
+
+      <div class="code-card">
+        <div class="code-top">
+          <div class="code-dots"><span></span><span></span><span></span></div>
+          <span class="code-file">umar-hayat.js</span>
+          <button type="button" class="copy-code-btn" id="copy-code" title="Copy code">Copy</button>
+        </div>
+        <pre id="dev-code"><span class="kw">const</span> developer = {
+  name: <span class="str">"Umar Hayat"</span>,
+  brand: <span class="str">"Lodhi Developer"</span>,
+  passion: <span class="str">"Web Development"</span>,
+  goal: <span class="str">"Build a Better Web"</span>
+};</pre>
+        <div class="code-mark">&lt;/&gt;</div>
+      </div>
+    </section>
+
+    <!-- ===================== TECHNICAL SKILLS ===================== -->
+    <section id="skills" class="panel row w">
+      <div class="row-head">
+        <div class="pill">👋 My Skills</div>
+        <h2>Technical <span>Skills</span></h2>
+        <p>Technologies I work with and master.</p>
+        <a href="#projects" class="btn sm">View All Skills &rarr;</a>
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <div class="card-ico">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#61dafb" stroke-width="1.6">
+              <circle cx="12" cy="12" r="2.2" fill="#61dafb" />
+              <ellipse cx="12" cy="12" rx="10" ry="4" />
+              <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)" />
+              <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)" />
+            </svg>
+          </div>
+          <h3>React</h3>
+          <p>Next.js</p>
+        </div>
+
+        <div class="card">
+          <div class="card-ico">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none">
+              <rect x="2" y="2" width="20" height="20" rx="4" fill="#3178c6" />
+              <text x="12" y="16" text-anchor="middle" fill="#fff" font-size="10" font-weight="700" font-family="Inter, sans-serif">TS</text>
+            </svg>
+          </div>
+          <h3>TypeScript</h3>
+          <p>JavaScript</p>
+        </div>
+
+        <div class="card">
+          <div class="card-ico">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none">
+              <path d="M12 6c-2.67 0-4.33 1.33-5 4 1-1.33 2.17-1.83 3.5-1.5.76.19 1.31.74 1.91 1.35C13.39 10.83 14.5 12 17 12c2.67 0 4.33-1.33 5-4-1 1.33-2.17 1.83-3.5 1.5-.76-.19-1.31-.74-1.91-1.35C15.61 7.17 14.5 6 12 6zM7 12c-2.67 0-4.33 1.33-5 4 1-1.33 2.17-1.83 3.5-1.5.76.19 1.31.74 1.91 1.35C8.39 16.83 9.5 18 12 18c2.67 0 4.33-1.33 5-4-1 1.33-2.17 1.83-3.5 1.5-.76-.19-1.31-.74-1.91-1.35C10.61 13.17 9.5 12 7 12z" fill="#38bdf8"/>
+            </svg>
+          </div>
+          <h3>Tailwind CSS</h3>
+          <p>Bootstrap</p>
+        </div>
+
+        <div class="card">
+          <div class="card-ico">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#68a063" stroke-width="1.8">
+              <polygon points="12 2 21 7 21 17 12 22 3 17 3 7 12 2" fill="#68a06322" />
+              <text x="12" y="15" text-anchor="middle" fill="#68a063" font-size="8" font-weight="700" stroke="none">JS</text>
+            </svg>
+          </div>
+          <h3>Node.js</h3>
+          <p>Express</p>
+        </div>
+
+        <div class="card">
+          <div class="card-ico">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#47a248" stroke-width="1.8">
+              <path d="M12 2C9 7 7 10.5 7 14a5 5 0 0 0 10 0c0-3.5-2-7-5-12z" fill="#47a24833" />
+              <line x1="12" y1="12" x2="12" y2="21" />
+            </svg>
+          </div>
+          <h3>MongoDB</h3>
+          <p>Firebase</p>
+        </div>
+
+        <div class="card">
+          <div class="card-ico">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none">
+              <polygon points="12 2 22 12 12 22 2 12" fill="#38bdf822" stroke="#38bdf8" stroke-width="1.8" />
+            </svg>
+          </div>
+          <h3>UI/UX</h3>
+          <p>Design</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MY SERVICES ===================== -->
+    <section id="services" class="panel row w">
+      <div class="row-head">
+        <div class="pill">👋 What I Do</div>
+        <h2>My <span>Services</span></h2>
+        <p>Complete web solutions tailored to your needs.</p>
+        <a href="#contact" class="btn sm">Explore Services &rarr;</a>
+      </div>
+
+      <div class="cards four">
+        <div class="card">
+          <div class="card-ico">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+          </div>
+          <h3>Web Development</h3>
+          <p>Modern &amp; scalable websites</p>
+        </div>
+
+        <div class="card">
+          <div class="card-ico">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+              <path d="M3 9h18"></path>
+              <path d="M9 21V9"></path>
+            </svg>
+          </div>
+          <h3>UI/UX Design</h3>
+          <p>Stunning user experiences</p>
+        </div>
+
+        <div class="card">
+          <div class="card-ico">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+            </svg>
+          </div>
+          <h3>Performance Optimization</h3>
+          <p>Speed &amp; SEO friendly</p>
+        </div>
+
+        <div class="card">
+          <div class="card-ico">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+            </svg>
+          </div>
+          <h3>Maintenance &amp; Support</h3>
+          <p>Ongoing support &amp; updates</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FEATURED PROJECTS ===================== -->
+    <section id="projects" class="panel w">
+      <div class="proj-head">
+        <div class="proj-head-left">
+          <span class="pill">👋 My Work</span>
+          <a href="#contact" class="btn sm">Start a Project &rarr;</a>
+        </div>
+        <h2>Featured <span>Projects</span></h2>
+        <div class="proj-head-right">Some of my best work.</div>
+      </div>
+
+      <!-- Interactive Category Filter Tabs -->
+      <div class="proj-filters" role="tablist" aria-label="Filter projects by category">
+        <button type="button" class="filter-btn active" data-filter="all">All Projects</button>
+        <button type="button" class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+        <button type="button" class="filter-btn" data-filter="3d">3D &amp; Motion</button>
+        <button type="button" class="filter-btn" data-filter="fullstack">Full Stack</button>
+      </div>
+
+      <div class="track">
+        <!-- Project 1 -->
+        <article class="proj" data-cat="ecommerce 3d">
+          <div class="proj-thumb">
+            <div class="proj-dots"><span></span><span></span><span></span></div>
+            <span class="proj-preview-tag">E-Commerce</span>
+            <div class="proj-preview-title">Luxury Fashion Store</div>
+          </div>
+          <div class="proj-body">
+            <h3>Luxury Fashion Store</h3>
+            <div class="proj-stack">HTML · CSS · JavaScript · Three.js</div>
+            <div class="proj-links">
+              <button type="button" data-project-title="Luxury Fashion Store" data-project-stack="HTML · CSS · JavaScript · Three.js" data-project-desc="Interactive 3D product showcase and responsive e-commerce storefront with smooth cart flow and dark-luxury styling.">Live Demo &#8599;</button>
+              <button type="button" data-project-title="Luxury Fashion Store — Case Study" data-project-stack="Architecture &amp; Performance" data-project-desc="Designed for fast mobile checkout, 60fps 3D garment previews, and high visual contrast.">Case Study &#8599;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="proj" data-cat="3d">
+          <div class="proj-thumb">
+            <div class="proj-dots"><span></span><span></span><span></span></div>
+            <span class="proj-preview-tag">Architecture</span>
+            <div class="proj-preview-title">Studio Interior Showcase</div>
+          </div>
+          <div class="proj-body">
+            <h3>Studio Interior Showcase</h3>
+            <div class="proj-stack">HTML · CSS · JavaScript · GSAP</div>
+            <div class="proj-links">
+              <button type="button" data-project-title="Studio Interior Showcase" data-project-stack="HTML · CSS · JavaScript · GSAP" data-project-desc="Editorial interior design portfolio featuring scroll-triggered GSAP animations and full-bleed project galleries.">Live Demo &#8599;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="proj" data-cat="fullstack 3d">
+          <div class="proj-thumb">
+            <div class="proj-dots"><span></span><span></span><span></span></div>
+            <span class="proj-preview-tag">Real Estate</span>
+            <div class="proj-preview-title">Prime Properties Portal</div>
+          </div>
+          <div class="proj-body">
+            <h3>Prime Properties Portal</h3>
+            <div class="proj-stack">React · Tailwind CSS · GSAP</div>
+            <div class="proj-links">
+              <button type="button" data-project-title="Prime Properties Portal" data-project-stack="React · Tailwind CSS · GSAP" data-project-desc="Modern property listing platform with instant filtering, virtual tour previews, and WhatsApp agent inquiry.">Live Demo &#8599;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="proj" data-cat="fullstack">
+          <div class="proj-thumb">
+            <div class="proj-dots"><span></span><span></span><span></span></div>
+            <span class="proj-preview-tag">SaaS / System</span>
+            <div class="proj-preview-title">Campus Management App</div>
+          </div>
+          <div class="proj-body">
+            <h3>Campus Management App</h3>
+            <div class="proj-stack">React · Node.js · MongoDB</div>
+            <div class="proj-links">
+              <button type="button" data-project-title="Campus Management App" data-project-stack="React · Node.js · MongoDB" data-project-desc="Full-stack student attendance, fee tracking, and academic dashboard built with role-based access control.">Overview &#8599;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="proj" data-cat="ecommerce 3d">
+          <div class="proj-thumb">
+            <div class="proj-dots"><span></span><span></span><span></span></div>
+            <span class="proj-preview-tag">Luxury Brand</span>
+            <div class="proj-preview-title">Chronos Watch Boutique</div>
+          </div>
+          <div class="proj-body">
+            <h3>Chronos Watch Boutique</h3>
+            <div class="proj-stack">HTML · CSS · Three.js · GSAP</div>
+            <div class="proj-links">
+              <button type="button" data-project-title="Chronos Watch Boutique" data-project-stack="HTML · CSS · Three.js · GSAP" data-project-desc="Bespoke timepiece landing page with interactive lighting, micro-animations, and concierge booking.">Live Demo &#8599;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 6 -->
+        <article class="proj" data-cat="3d">
+          <div class="proj-thumb">
+            <div class="proj-dots"><span></span><span></span><span></span></div>
+            <span class="proj-preview-tag">Healthcare</span>
+            <div class="proj-preview-title">Aesthetic Clinic Platform</div>
+          </div>
+          <div class="proj-body">
+            <h3>Aesthetic Clinic Platform</h3>
+            <div class="proj-stack">HTML · CSS · JavaScript · GSAP</div>
+            <div class="proj-links">
+              <button type="button" data-project-title="Aesthetic Clinic Platform" data-project-stack="HTML · CSS · JavaScript · GSAP" data-project-desc="Clean appointment booking and treatment catalog website optimized for local SEO and mobile speed.">Live Demo &#8599;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 7 -->
+        <article class="proj" data-cat="ecommerce fullstack">
+          <div class="proj-thumb">
+            <div class="proj-dots"><span></span><span></span><span></span></div>
+            <span class="proj-preview-tag">Retail</span>
+            <div class="proj-preview-title">Signature Apparel Store</div>
+          </div>
+          <div class="proj-body">
+            <h3>Signature Apparel Store</h3>
+            <div class="proj-stack">Next.js · Tailwind · Stripe</div>
+            <div class="proj-links">
+              <button type="button" data-project-title="Signature Apparel Store" data-project-stack="Next.js · Tailwind · Stripe" data-project-desc="Fast server-rendered clothing storefront with size guides, wishlist, and seamless checkout.">Live Demo &#8599;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 8 -->
+        <article class="proj" data-cat="3d">
+          <div class="proj-thumb">
+            <div class="proj-dots"><span></span><span></span><span></span></div>
+            <span class="proj-preview-tag">Portfolio</span>
+            <div class="proj-preview-title">Creative Agency Hub</div>
+          </div>
+          <div class="proj-body">
+            <h3>Creative Agency Hub</h3>
+            <div class="proj-stack">HTML · CSS · JavaScript</div>
+            <div class="proj-links">
+              <button type="button" data-project-title="Creative Agency Hub" data-project-stack="HTML · CSS · JavaScript" data-project-desc="Minimalist agency showcase with smooth section transitions, service breakdown, and instant lead capture.">Live Demo &#8599;</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS & CONTACT DUO ===================== -->
+    <div class="duo w">
+      <!-- Testimonials -->
+      <section id="reviews" class="panel reviews-panel">
+        <div>
+          <div class="pill">👋 Testimonials</div>
+          <h2>What Clients <span>Say</span></h2>
+          <p>Feedback from my clients.</p>
+        </div>
+
+        <blockquote>
+          <strong>"Clean, fast &amp; delivered on time."</strong>
+          <span>Client reviews will appear here as you add your completed project testimonials.</span>
+        </blockquote>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="panel contact-panel">
+        <h2>Let's Work <span>Together!</span></h2>
+        <p class="contact-intro">
+          Have a project in mind or want to discuss opportunities? Feel free to reach out &ndash; I'm just a message away.
+        </p>
+
+        <div class="contact-links">
+          <a href="https://wa.me/923000000000" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            WhatsApp: +92 300 0000000
+          </a>
+          <a href="tel:+923000000000">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            +92 300 0000000
+          </a>
+          <a href="mailto:hello@lodhideveloper.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            hello@lodhideveloper.com
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            @lodhideveloper
+          </a>
+        </div>
+
+        <form id="cf" data-whatsapp="923000000000">
+          <input id="cf-name" type="text" placeholder="Your name" minlength="2" required />
+          <input id="cf-email" type="email" placeholder="Your email" required />
+          <textarea id="cf-msg" rows="3" placeholder="Your message" minlength="10" required></textarea>
+          <button type="submit" class="btn solid">Send on WhatsApp</button>
+        </form>
+
+        <!-- Decorative Gold-Lit Plant SVG Accent -->
+        <svg class="plant-decor" viewBox="0 0 120 140" fill="none" aria-hidden="true">
+          <path d="M35 100 L85 100 L78 134 L42 134 Z" fill="#1c140b" stroke="#f0c38466" stroke-width="1.5" />
+          <ellipse cx="60" cy="100" rx="26" ry="5" fill="#2a1c0d" stroke="#f0c38488" stroke-width="1.2" />
+          <path d="M60 98 C58 72 42 54 24 44 C42 46 56 62 60 88 Z" fill="#2d4a2b" stroke="#f0c38444" stroke-width="1" />
+          <path d="M60 98 C62 68 78 48 98 38 C78 42 64 58 60 88 Z" fill="#355832" stroke="#f0c38444" stroke-width="1" />
+          <path d="M60 98 C56 62 56 38 60 16 C65 38 66 62 60 98 Z" fill="#3d663a" stroke="#f0c38455" stroke-width="1" />
+        </svg>
+      </section>
+    </div>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="w">
+    <div class="brand">
+      <div class="monogram">L<span>D</span></div>
+      <div class="brand-text">
+        <strong>Lodhi Developer</strong>
+        <small>Umar Hayat &bull; Web Developer</small>
+      </div>
+    </div>
+
+    <div class="footer-tagline">Code &bull; Create &bull; Innovate</div>
+
+    <div class="socials" aria-label="Footer social links">
+      <a href="https://wa.me/923000000000" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      </a>
+      <a href="tel:+923000000000" aria-label="Call">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      </a>
+      <a href="mailto:hello@lodhideveloper.com" aria-label="Email">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+      </a>
+      <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- ===================== PROJECT MODAL ===================== -->
+  <div id="proj-modal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button id="modal-close" class="modal-close" type="button" aria-label="Close">&times;</button>
+      <h3 id="modal-title"></h3>
+      <div id="modal-stack" class="modal-stack"></div>
+      <p id="modal-desc"></p>
+      <a href="#contact" class="btn solid sm" onclick="document.getElementById('proj-modal').classList.remove('open')">Request Similar Project &rarr;</a>
+    </div>
+  </div>
+
+  <!-- Toast Notification, Control Panel Trigger & Back to Top -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <button id="open-admin" class="admin-trigger" type="button" aria-label="Open Control Panel" title="Customize Portfolio">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+    <span>Control Panel</span>
+  </button>
+  <button id="back-top" class="back-top" type="button" aria-label="Back to top" title="Back to top">&uarr;</button>
+
+  <!-- ===================== CONTROL PANEL DRAWER ===================== -->
+  <aside id="admin-drawer" class="admin-drawer" aria-hidden="true" aria-label="Portfolio Control Panel">
+    <div class="admin-head">
+      <div>
+        <h3>Control <span>Panel</span></h3>
+        <small>Customize details, projects &amp; features</small>
+      </div>
+      <button type="button" id="close-admin" class="modal-close" aria-label="Close Control Panel">&times;</button>
+    </div>
+
+    <div class="admin-tabs" role="tablist">
+      <button type="button" class="admin-tab active" data-tab="tab-profile">Profile</button>
+      <button type="button" class="admin-tab" data-tab="tab-contact">Contact</button>
+      <button type="button" class="admin-tab" data-tab="tab-projects">Projects</button>
+      <button type="button" class="admin-tab" data-tab="tab-features">Features</button>
+    </div>
+
+    <div class="admin-body">
+      <!-- Tab 1: Profile -->
+      <div id="tab-profile" class="admin-pane active">
+        <label class="ctrl-label">First Name
+          <input type="text" id="cfg-first" placeholder="Umar" />
+        </label>
+        <label class="ctrl-label">Last Name
+          <input type="text" id="cfg-last" placeholder="Hayat" />
+        </label>
+        <label class="ctrl-label">Brand / Business Name
+          <input type="text" id="cfg-brand" placeholder="Lodhi Developer" />
+        </label>
+        <label class="ctrl-label">Hero Bio
+          <textarea id="cfg-bio" rows="3"></textarea>
+        </label>
+        <div class="ctrl-row-3">
+          <label class="ctrl-label">Years
+            <input type="text" id="cfg-stat-years" placeholder="2+" />
+          </label>
+          <label class="ctrl-label">Projects
+            <input type="text" id="cfg-stat-projects" placeholder="10+" />
+          </label>
+          <label class="ctrl-label">Satisfaction
+            <input type="text" id="cfg-stat-sat" placeholder="100%" />
+          </label>
+        </div>
+        <label class="ctrl-label">Upload Your Photo (Hero &amp; About)
+          <input type="file" id="cfg-photo-file" accept="image/*" />
+        </label>
+      </div>
+
+      <!-- Tab 2: Contact -->
+      <div id="tab-contact" class="admin-pane">
+        <label class="ctrl-label">WhatsApp Number (with country code, no +)
+          <input type="text" id="cfg-whatsapp" placeholder="923000000000" />
+        </label>
+        <label class="ctrl-label">Display Phone Number
+          <input type="text" id="cfg-phone" placeholder="+92 300 0000000" />
+        </label>
+        <label class="ctrl-label">Email Address
+          <input type="email" id="cfg-email" placeholder="hello@lodhideveloper.com" />
+        </label>
+        <label class="ctrl-label">Instagram Handle
+          <input type="text" id="cfg-insta" placeholder="@lodhideveloper" />
+        </label>
+        <label class="ctrl-label">Instagram URL
+          <input type="url" id="cfg-insta-url" placeholder="https://instagram.com" />
+        </label>
+      </div>
+
+      <!-- Tab 3: Projects -->
+      <div id="tab-projects" class="admin-pane">
+        <div class="ctrl-section-title">Add New Project</div>
+        <div class="ctrl-add-proj">
+          <input type="text" id="new-proj-title" placeholder="Project Title" />
+          <input type="text" id="new-proj-stack" placeholder="Tech Stack (e.g. React · Node.js)" />
+          <select id="new-proj-cat">
+            <option value="ecommerce">E-Commerce</option>
+            <option value="3d">3D &amp; Motion</option>
+            <option value="fullstack">Full Stack</option>
+          </select>
+          <input type="url" id="new-proj-url" placeholder="Live Demo URL (optional)" />
+          <textarea id="new-proj-desc" rows="2" placeholder="Short project description"></textarea>
+          <button type="button" id="add-proj-btn" class="btn solid sm">+ Add Project</button>
+        </div>
+        <div class="ctrl-section-title" style="margin-top:16px;">Manage Projects</div>
+        <div id="admin-proj-list" class="admin-proj-list"></div>
+      </div>
+
+      <!-- Tab 4: Features & Enablement -->
+      <div id="tab-features" class="admin-pane">
+        <div class="ctrl-section-title">Enable / Disable Features</div>
+        <label class="toggle-row">
+          <span>Gold Particles &amp; Cursor Glow</span>
+          <input type="checkbox" id="tog-particles" checked />
+        </label>
+        <label class="toggle-row">
+          <span>Typing Role Rotator</span>
+          <input type="checkbox" id="tog-typing" checked />
+        </label>
+        <label class="toggle-row">
+          <span>3D Card Tilt Effect</span>
+          <input type="checkbox" id="tog-tilt" checked />
+        </label>
+        <label class="toggle-row">
+          <span>Available for Freelance Badge</span>
+          <input type="checkbox" id="tog-avail" checked />
+        </label>
+        <label class="toggle-row">
+          <span>Testimonials Section</span>
+          <input type="checkbox" id="tog-reviews" checked />
+        </label>
+
+        <div class="ctrl-section-title" style="margin-top:16px;">Accent Theme Color</div>
+        <div class="theme-swatches">
+          <button type="button" class="swatch active" data-accent="#f0c384" data-glow="#f0a84c" style="background:#f0c384" title="Champagne Gold"></button>
+          <button type="button" class="swatch" data-accent="#4ade80" data-glow="#22c55e" style="background:#4ade80" title="Emerald"></button>
+          <button type="button" class="swatch" data-accent="#38bdf8" data-glow="#0284c7" style="background:#38bdf8" title="Royal Cyan"></button>
+          <button type="button" class="swatch" data-accent="#fb7185" data-glow="#e11d48" style="background:#fb7185" title="Rose Gold"></button>
+        </div>
+
+        <div class="admin-actions-row">
+          <button type="button" id="export-cfg" class="btn sm">Export JSON</button>
+          <button type="button" id="reset-cfg" class="btn sm">Reset Default</button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
